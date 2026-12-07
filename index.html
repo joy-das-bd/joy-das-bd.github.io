@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joy Das | Academic Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #f4f6f9; color: #222; line-height: 1.6; }
+    .container { max-width: 1150px; margin: 40px auto; display: flex; gap: 30px; padding: 0 20px; }
+    
+    /* Left Profile Sidebar */
+    .sidebar { width: 320px; background: #1e293b; color: #fff; border-radius: 12px; padding: 30px 22px; text-align: center; height: fit-content; position: sticky; top: 30px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+    .profile-pic { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #38bdf8; margin-bottom: 16px; background: #334155; }
+    .sidebar h1 { font-size: 1.6rem; margin-bottom: 6px; }
+    .sidebar .role { font-size: 0.95rem; color: #cbd5e1; margin-bottom: 14px; }
+    .sidebar .affiliation { font-size: 0.88rem; color: #94a3b8; margin-bottom: 20px; border-top: 1px solid #334155; padding-top: 14px; }
+    .links { display: flex; flex-direction: column; gap: 10px; }
+    .links a { display: block; padding: 9px 14px; background: #334155; color: #f8fafc; text-decoration: none; border-radius: 6px; font-size: 0.9rem; transition: 0.2s; }
+    .links a:hover { background: #0284c7; }
+
+    /* Right Main Content */
+    .main { flex: 1; display: flex; flex-direction: column; gap: 24px; }
+    .card { background: #fff; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 15px rgba(0,0,0,0.04); }
+    .card h2 { font-size: 1.35rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 18px; }
+    .card p { color: #334155; margin-bottom: 12px; }
+    .item { margin-bottom: 18px; }
+    .item:last-child { margin-bottom: 0; }
+    .item h3 { font-size: 1.08rem; color: #1e293b; }
+    .item .meta { font-size: 0.88rem; color: #0284c7; font-weight: 600; margin-bottom: 4px; }
+    .item p { font-size: 0.95rem; color: #475569; margin-bottom: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tag { background: #e0f2fe; color: #0369a1; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 500; }
+
+    @media (max-width: 850px) {
+      .container { flex-direction: column; }
+      .sidebar { width: 100%; position: static; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Left Profile Card -->
+  <aside class="sidebar">
+    <img src="profile.jpg" alt="Joy Das" class="profile-pic" />
+    <h1>Joy Das</h1>
+    <div class="role">Graduate Researcher in Sociology</div>
+    <div class="affiliation">
+      Department of Sociology<br />
+      University of Chittagong<br />
+      Chattogram, Bangladesh
+    </div>
+    <div class="links">
+      <a href="mailto:joydas.soc.cu@gmail.com">Email Me</a>
+      <a href="https://www.linkedin.com/in/joydas-cu" target="_blank">LinkedIn</a>
+      <a href="#" target="_blank">Google Scholar</a>
+      <a href="#" target="_blank">ORCID</a>
+      <a href="https://github.com/joy-das-bd" target="_blank">GitHub</a>
+    </div>
+  </aside>
+
+  <!-- Right Content Area -->
+  <main class="main">
+    <section class="card">
+      <h2>Hi, This is Joy Das</h2>
+      <p>
+        I am a Sociology graduate researcher focusing on internal migration, urban transformation, informal labor markets, and environmental vulnerabilities in rapidly urbanizing cities of Bangladesh.
+      </p>
+      <p>
+        My methodological training spans mixed-methods social research—integrating quantitative survey analysis (SPSS, R) with qualitative in-depth interviews (IDIs) and key informant interviews (KIIs)—to inform inclusive and sustainable urban planning.
+      </p>
+      <div class="tags">
+        <span class="tag">Internal Migration</span>
+        <span class="tag">Urban Transformation</span>
+        <span class="tag">Informal Economy</span>
+        <span class="tag">Urban Waterlogging</span>
+        <span class="tag">Mixed-Methods Research</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Academic Credentials</h2>
+      <div class="item">
+        <div class="meta">Ongoing | University of Chittagong</div>
+        <h3>Master of Social Science (MSS) in Sociology</h3>
+        <p><strong>Thesis:</strong> Internal Migration and City Transformation: A Sociological Study in Chattogram City.</p>
+      </div>
+      <div class="item">
+        <div class="meta">Completed 2026 | University of Chittagong</div>
+        <h3>Bachelor of Social Science (BSS) in Sociology</h3>
+        <p><strong>Undergraduate Monograph:</strong> Empirical field study on the socio-economic conditions and livelihoods of rickshaw pullers in Chattogram.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Research Experience & Projects</h2>
+      <div class="item">
+        <div class="meta">Mixed-Methods Urban Research | Chattogram City</div>
+        <h3>Urban Waterlogging and Community Vulnerability</h3>
+        <p>Investigating drainage challenges and socio-spatial impacts across key commercial and residential hubs (Agrabad, Muradpur, Chawkbazar, New Market) through household surveys and KIIs with city officials and public representatives.</p>
+      </div>
+      <div class="item">
+        <div class="meta">Manuscript in Preparation</div>
+        <h3>Gendered Inequalities Among Migrant Women Informal Workers</h3>
+        <p>Examining wage disparities, housing precarity, and social networks among female internal migrants working in Chattogram's informal sector.</p>
+      </div>
+      <div class="item">
+        <div class="meta">Field Research & Data Collection</div>
+        <h3>Social & Consumer Survey Enumerator</h3>
+        <p>Conducted structured household surveys and qualitative field interviews across urban neighborhoods in Chattogram.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Conferences & Certifications</h2>
+      <div class="item">
+        <div class="meta">Conference Presentation | 2026</div>
+        <h3>Academic Conference at American International University-Bangladesh (AIUB)</h3>
+        <p>Presented empirical research findings on urban social dynamics.</p>
+      </div>
+      <div class="item">
+        <div class="meta">Training & Skills</div>
+        <h3>Data Analysis & Research Tools</h3>
+        <p>Proficient in SPSS, R (dplyr, ggplot2), Zotero, Mendeley, and academic survey design.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
